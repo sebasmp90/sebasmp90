@@ -1,10 +1,11 @@
 ## 👋 Hola, soy Sebastián Muñoz Palacio
 
-Ingeniero informático especializado en **analítica de datos e inteligencia de negocios**.
-Trabajo como analista e ingeniero de datos y estoy cursando una **maestría en Ciencia de Datos** en la UPB.
-Cofundador de **SIS Analytics**.
+**Ingeniero de datos** y **Magíster en Ciencia de Datos** (Universidad Pontificia Bolivariana).
+Ingeniero informático con especialización en analítica de datos e inteligencia de negocios.
+Diseño y construyo plataformas de datos en **Azure**: lakehouses con arquitectura medallón en **Microsoft Fabric** y **Databricks**, orquestación con **Data Factory**, gobierno de datos y modelos dimensionales listos para **Power BI**.
+Cofundador de **[SIS Analytics](https://sisanalytics.co/)**.
 
-> **English:** Data engineer and BI analyst from Medellín, Colombia. I build lakehouses and data warehouses on Databricks and Microsoft Fabric, and I'm finishing an MSc in Data Science focused on RAG systems for the public sector.
+> **English:** Data engineer with an MSc in Data Science from UPB (Medellín, Colombia). I design and build Azure data platforms: medallion lakehouses on Microsoft Fabric and Databricks, Data Factory orchestration, data governance and dimensional models ready for Power BI. Co-founder of [SIS Analytics](https://sisanalytics.co/).
 
 📍 Medellín, Colombia
 
@@ -21,31 +22,38 @@ Cofundador de **SIS Analytics**.
 
 ### 🛠️ Tecnologías
 
-**Datos e ingeniería**
+**Azure y Microsoft**
+
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-117865?style=for-the-badge&logo=fabric&logoColor=white)
+![Azure Data Factory](https://img.shields.io/badge/Data%20Factory-0062AD?style=for-the-badge&logo=datafactory&logoColor=white)
+![Azure Databricks](https://img.shields.io/badge/Azure%20Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Microsoft Purview](https://img.shields.io/badge/Purview-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+**Ingeniería de datos**
 
 ![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Fabric-117865?style=for-the-badge&logo=fabric&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Azure Data Factory](https://img.shields.io/badge/Data%20Factory-0062AD?style=for-the-badge&logo=datafactory&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD4?style=for-the-badge&logo=delta&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-**Analítica, ML e IA**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-
-**Herramientas**
-
 ![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+**Machine learning e IA**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 ### 📫 Contacto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastian-mu%C3%B1oz-palacio/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sebasmp90@gmail.com)
+[![Email](https://img.shields.io/badge/sebasmp90%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sebasmp90@gmail.com)
+
+**SIS Analytics**
+
+[![Sitio web](https://img.shields.io/badge/Web-sisanalytics.co-1F2937?style=for-the-badge)](https://sisanalytics.co/)
+[![Correo SIS Analytics](https://img.shields.io/badge/Email-contacto%40sisanalytics.co-1F2937?style=for-the-badge)](mailto:contacto@sisanalytics.co)
